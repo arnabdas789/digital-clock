@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Clock</title>
+<style>
+body{background:#000;color:#22c55e;font-family:monospace;
+text-align:center;padding-top:30vh}
+h1{font-size:64px;margin:0}
+p{color:#fff;font-size:20px}
+</style></head><body>
+<h1 id="time">00:00:00</h1>
+<p id="date"></p>
+<script>
+function tick(){
+let d=new Date();
+document.getElementById('time').textContent=d.toLocaleTimeString();
+document.getElementById('date').textContent=d.toDateString();
+}
+setInterval(tick,1000);tick();
+</script></body></html>
